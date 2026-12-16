@@ -1,0 +1,652 @@
+{
+ "versi": 1,
+ "catatan": "Soal TWK + TIU tambahan orisinal. Numerik dihitung otomatis. Semua terverifikasi:false.",
+ "soal": [
+  {
+   "id": "tiu-num-t03-0001",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 3, 10, 29, 66, 127, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "166",
+    "179",
+    "218",
+    "231",
+    "205"
+   ],
+   "kunci": 2,
+   "pembahasan": "Pola n pangkat tiga + 2: 6^3 + 2 = 218.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t03-0002",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 5, 10, 14, 28, 32, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "80",
+    "56",
+    "64",
+    "68",
+    "72"
+   ],
+   "kunci": 2,
+   "pembahasan": "Pola bergantian: dikali 2, ditambah 4, dikali 2, ... Suku berikutnya 32 x 2 = 64.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t03-0003",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 256, 128, 64, 32, 16, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "11",
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "kunci": 4,
+   "pembahasan": "Setiap suku dibagi 2: 16 / 2 = 8.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t03-0004",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "8 pekerja menyelesaikan suatu proyek dalam 6 hari. Jika proyek yang sama dikerjakan 12 pekerja dengan kecepatan sama, proyek selesai dalam ... hari",
+   "opsi": [
+    "7",
+    "6",
+    "3",
+    "4",
+    "1"
+   ],
+   "kunci": 3,
+   "pembahasan": "Total pekerjaan = 8 x 6 = 48 hari-pekerja. Untuk 12 pekerja: 48 / 12 = 4 hari.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t03-0005",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Panjang sebuah persegi panjang dua kali lebarnya. Jika kelilingnya 36 cm, luasnya adalah ... cm persegi",
+   "opsi": [
+    "80",
+    "72",
+    "88",
+    "92",
+    "84"
+   ],
+   "kunci": 1,
+   "pembahasan": "Misal lebar l, panjang 2l. Keliling = 2(2l + l) = 6l = 36, jadi l = 6, panjang = 12. Luas = 12 x 6 = 72.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t03-0006",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Dari 60 orang, 29 orang suka kopi, 29 orang suka teh, dan 21 orang suka keduanya. Jumlah orang yang tidak suka keduanya adalah ...",
+   "opsi": [
+    "25",
+    "21",
+    "28",
+    "22",
+    "23"
+   ],
+   "kunci": 4,
+   "pembahasan": "Suka paling sedikit satu = 29 + 29 - 21 = 37. Tidak suka keduanya = 60 - 37 = 23.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t03-0007",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Berapa persen 30 dari 150?",
+   "opsi": [
+    "40%",
+    "20%",
+    "25%",
+    "45%",
+    "5%"
+   ],
+   "kunci": 1,
+   "pembahasan": "Persentase = 30 / 150 x 100% = 20%.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t03-0008",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Setelah naik 10%, harga sebuah barang menjadi Rp44.000. Harga semula adalah ...",
+   "opsi": [
+    "Rp60.000",
+    "Rp20.000",
+    "Rp25.000",
+    "Rp55.000",
+    "Rp40.000"
+   ],
+   "kunci": 4,
+   "pembahasan": "Harga baru = 110% x harga semula = Rp44.000. Harga semula = Rp44.000 / 1,1 = Rp40.000.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t03-0009",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Rata-rata nilai 20 siswa kelas A adalah 84, dan rata-rata nilai 20 siswa kelas B adalah 88. Rata-rata nilai seluruh siswa adalah ...",
+   "opsi": [
+    "71",
+    "91",
+    "106",
+    "86",
+    "81"
+   ],
+   "kunci": 3,
+   "pembahasan": "Jumlah nilai = 20 x 84 + 20 x 88 = 3440. Rata-rata = 3440 / 40 = 86.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t03-0010",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Pada peta berskala 1 : 200.000, jarak dua kota adalah 4 cm. Jarak sebenarnya adalah ... km",
+   "opsi": [
+    "9,5",
+    "8",
+    "7",
+    "10",
+    "9"
+   ],
+   "kunci": 1,
+   "pembahasan": "Jarak nyata = 4 x 200.000 cm = 800.000 cm = 8 km.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-ver-t03-0001",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Sinonim kata PROGRESIF adalah ...",
+   "opsi": [
+    "mundur",
+    "maju",
+    "tetap",
+    "ragu",
+    "lambat"
+   ],
+   "kunci": 1,
+   "pembahasan": "Progresif berarti maju atau berkembang ke arah lebih baik.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-ver-t03-0002",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Petani : sawah = nelayan : ...",
+   "opsi": [
+    "kapal",
+    "laut",
+    "ikan",
+    "jaring",
+    "pelabuhan"
+   ],
+   "kunci": 1,
+   "pembahasan": "Profesi dan tempat bekerjanya.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-log-t03-0001",
+   "kategori": "TIU",
+   "subtema": "Logika",
+   "soal": "Semua A adalah B. Tidak ada B yang C. Kesimpulan yang tepat adalah ...",
+   "opsi": [
+    "Semua A adalah C",
+    "Tidak ada A yang C",
+    "Sebagian A adalah C",
+    "Semua C adalah A",
+    "Tidak dapat disimpulkan"
+   ],
+   "kunci": 1,
+   "pembahasan": "A termasuk B, dan B tidak beririsan dengan C, maka A tidak beririsan dengan C.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-log-t03-0002",
+   "kategori": "TIU",
+   "subtema": "Logika",
+   "soal": "Jika kemarin hari Rabu, maka lusa adalah hari ...",
+   "opsi": [
+    "Jumat",
+    "Sabtu",
+    "Minggu",
+    "Kamis",
+    "Senin"
+   ],
+   "kunci": 1,
+   "pembahasan": "Kemarin Rabu berarti hari ini Kamis. Lusa = Kamis + 2 = Sabtu.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-pancasil-t03-0001",
+   "kategori": "TWK",
+   "subtema": "Pancasila",
+   "soal": "Lambang sila kelima Pancasila adalah ...",
+   "opsi": [
+    "Bintang",
+    "Rantai",
+    "Pohon beringin",
+    "Kepala banteng",
+    "Padi dan kapas"
+   ],
+   "kunci": 4,
+   "pembahasan": "Sila kelima dilambangkan padi dan kapas.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-pancasil-t03-0002",
+   "kategori": "TWK",
+   "subtema": "Pancasila",
+   "soal": "Sila kedua Pancasila berbunyi ...",
+   "opsi": [
+    "Ketuhanan Yang Maha Esa",
+    "Persatuan Indonesia",
+    "Kemanusiaan yang adil dan beradab",
+    "Keadilan sosial bagi seluruh rakyat Indonesia",
+    "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan"
+   ],
+   "kunci": 2,
+   "pembahasan": "Sila kedua: Kemanusiaan yang adil dan beradab.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-pancasil-t03-0003",
+   "kategori": "TWK",
+   "subtema": "Pancasila",
+   "soal": "Rumusan Pancasila yang sah dan berlaku sebagai dasar negara tercantum dalam ...",
+   "opsi": [
+    "Piagam Jakarta",
+    "Pembukaan UUD 1945 alinea keempat",
+    "Pidato Soekarno 1 Juni 1945",
+    "Naskah Proklamasi",
+    "Penjelasan UUD 1945 saja"
+   ],
+   "kunci": 1,
+   "pembahasan": "Rumusan resmi Pancasila ada pada alinea keempat Pembukaan UUD 1945.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-sejarah-t03-0001",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Hari Pendidikan Nasional diperingati setiap tanggal ...",
+   "opsi": [
+    "2 Mei",
+    "20 Mei",
+    "1 Juni",
+    "28 Oktober",
+    "10 November"
+   ],
+   "kunci": 0,
+   "pembahasan": "Bertepatan dengan hari lahir Ki Hajar Dewantara, 2 Mei.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-sejarah-t03-0002",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Teks Proklamasi Kemerdekaan Indonesia dibacakan di ...",
+   "opsi": [
+    "Jalan Medan Merdeka Utara",
+    "Jalan Pegangsaan Timur Nomor 56, Jakarta",
+    "Gedung Volksraad",
+    "Lapangan Ikada",
+    "Istana Merdeka"
+   ],
+   "kunci": 1,
+   "pembahasan": "Proklamasi dibacakan 17 Agustus 1945 di Jalan Pegangsaan Timur 56.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-sejarah-t03-0003",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Bendera pusaka Sang Saka Merah Putih yang dikibarkan saat proklamasi dijahit oleh ...",
+   "opsi": [
+    "Fatmawati",
+    "S.K. Trimurti",
+    "Cut Nyak Dien",
+    "R.A. Kartini",
+    "Dewi Sartika"
+   ],
+   "kunci": 0,
+   "pembahasan": "Bendera dijahit oleh Fatmawati.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-sejarah-t03-0004",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Perundingan Linggarjati 1946 mengakui kekuasaan de facto Republik Indonesia atas ...",
+   "opsi": [
+    "Jawa, Madura, dan Sumatera",
+    "Seluruh bekas Hindia Belanda",
+    "Kalimantan dan Sulawesi",
+    "Jawa saja",
+    "Sumatera dan Sulawesi"
+   ],
+   "kunci": 0,
+   "pembahasan": "Hasil Linggarjati: pengakuan de facto atas Jawa, Madura, dan Sumatera.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-sejarah-t03-0005",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Pemerintah Darurat Republik Indonesia (PDRI) pada tahun 1948 dipimpin oleh ...",
+   "opsi": [
+    "Mohammad Hatta",
+    "Sutan Sjahrir",
+    "Sjafruddin Prawiranegara",
+    "Amir Sjarifuddin",
+    "Mohammad Natsir"
+   ],
+   "kunci": 2,
+   "pembahasan": "Setelah Yogyakarta diduduki, PDRI dipimpin Sjafruddin Prawiranegara.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-sejarah-t03-0006",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Serangan Umum di Yogyakarta yang membuktikan keberadaan TNI terjadi pada tanggal ...",
+   "opsi": [
+    "1 Maret 1949",
+    "17 Agustus 1949",
+    "27 Desember 1949",
+    "19 Desember 1948",
+    "10 November 1945"
+   ],
+   "kunci": 0,
+   "pembahasan": "Serangan Umum 1 Maret 1949.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-sejarah-t03-0007",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Sidang PPKI tanggal 18 Agustus 1945 memilih Presiden dan Wakil Presiden pertama, yaitu ...",
+   "opsi": [
+    "Soekarno dan Mohammad Hatta",
+    "Soekarno dan Sutan Sjahrir",
+    "Mohammad Hatta dan Soepomo",
+    "Soekarno dan Soepomo",
+    "Mohammad Yamin dan Mohammad Hatta"
+   ],
+   "kunci": 0,
+   "pembahasan": "Soekarno dan Mohammad Hatta terpilih.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-sejarah-t03-0008",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Surat Perintah Sebelas Maret (Supersemar) dikeluarkan pada tahun ...",
+   "opsi": [
+    "1959",
+    "1965",
+    "1966",
+    "1967",
+    "1971"
+   ],
+   "kunci": 2,
+   "pembahasan": "Supersemar 11 Maret 1966.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-sejarah-t03-0009",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Pemilihan umum pertama di Indonesia diselenggarakan pada tahun ...",
+   "opsi": [
+    "1945",
+    "1955",
+    "1959",
+    "1971",
+    "1977"
+   ],
+   "kunci": 1,
+   "pembahasan": "Pemilu pertama berlangsung tahun 1955.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-uud-t03-0001",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Kekuasaan kehakiman menurut UUD NRI Tahun 1945 dilakukan oleh Mahkamah Agung dan badan peradilan di bawahnya, serta oleh ...",
+   "opsi": [
+    "Komisi Yudisial",
+    "Mahkamah Konstitusi",
+    "Kejaksaan Agung",
+    "Badan Pemeriksa Keuangan",
+    "Dewan Perwakilan Daerah"
+   ],
+   "kunci": 1,
+   "pembahasan": "Pasal 24 ayat (2).",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-lembagan-t03-0001",
+   "kategori": "TWK",
+   "subtema": "Lembaga Negara",
+   "soal": "Lembaga yang bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara adalah ...",
+   "opsi": [
+    "Mahkamah Konstitusi",
+    "Badan Pemeriksa Keuangan",
+    "Komisi Yudisial",
+    "Bank Indonesia",
+    "Dewan Perwakilan Daerah"
+   ],
+   "kunci": 1,
+   "pembahasan": "Pasal 23E: BPK.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-lembagan-t03-0002",
+   "kategori": "TWK",
+   "subtema": "Lembaga Negara",
+   "soal": "Salah satu wewenang Komisi Yudisial adalah ...",
+   "opsi": [
+    "menguji undang-undang terhadap UUD",
+    "mengusulkan pengangkatan hakim agung",
+    "memutus sengketa pemilu",
+    "membuat undang-undang",
+    "memeriksa keuangan negara"
+   ],
+   "kunci": 1,
+   "pembahasan": "Pasal 24B: KY berwenang mengusulkan pengangkatan hakim agung.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-lembagan-t03-0003",
+   "kategori": "TWK",
+   "subtema": "Lembaga Negara",
+   "soal": "Anggota Dewan Perwakilan Daerah dipilih dari ...",
+   "opsi": [
+    "setiap provinsi",
+    "setiap kabupaten",
+    "setiap kecamatan",
+    "partai politik",
+    "organisasi masyarakat"
+   ],
+   "kunci": 0,
+   "pembahasan": "Pasal 22C ayat (1): anggota DPD dipilih dari setiap provinsi melalui pemilihan umum.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-uud-t03-0002",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 18 ayat (1) UUD NRI Tahun 1945 menyatakan Negara Kesatuan Republik Indonesia dibagi atas ...",
+   "opsi": [
+    "daerah provinsi, kabupaten, dan kota",
+    "negara bagian",
+    "kerajaan-kerajaan",
+    "wilayah militer",
+    "daerah istimewa saja"
+   ],
+   "kunci": 0,
+   "pembahasan": "NKRI dibagi atas daerah provinsi, dan provinsi dibagi atas kabupaten dan kota.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-uud-t03-0003",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 27 ayat (1) UUD NRI Tahun 1945 menyatakan bahwa segala warga negara bersamaan kedudukannya di dalam ...",
+   "opsi": [
+    "hukum dan pemerintahan",
+    "pendidikan dan ekonomi",
+    "agama dan budaya",
+    "militer dan politik",
+    "ekonomi dan sosial"
+   ],
+   "kunci": 0,
+   "pembahasan": "Persamaan kedudukan di dalam hukum dan pemerintahan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-uud-t03-0004",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 29 ayat (2) UUD NRI Tahun 1945 menjamin kemerdekaan tiap penduduk untuk ...",
+   "opsi": [
+    "memeluk agamanya dan beribadat menurut agamanya",
+    "mengganti agama setiap saat tanpa batas",
+    "membentuk negara agama",
+    "menolak membayar pajak",
+    "mengabaikan hukum negara"
+   ],
+   "kunci": 0,
+   "pembahasan": "Negara menjamin kemerdekaan memeluk agama dan beribadat.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-uud-t03-0005",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 32 ayat (1) UUD NRI Tahun 1945 menyatakan bahwa negara memajukan ...",
+   "opsi": [
+    "kebudayaan nasional Indonesia",
+    "industri dalam negeri",
+    "pariwisata dunia",
+    "pertahanan negara",
+    "perdagangan bebas"
+   ],
+   "kunci": 0,
+   "pembahasan": "Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-uud-t03-0006",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 34 ayat (1) UUD NRI Tahun 1945 menyatakan bahwa fakir miskin dan anak-anak terlantar ...",
+   "opsi": [
+    "dipelihara oleh negara",
+    "ditanggung oleh keluarga masing-masing",
+    "ditanggung oleh yayasan",
+    "diatur oleh pemerintah daerah saja",
+    "tidak diatur"
+   ],
+   "kunci": 0,
+   "pembahasan": "Fakir miskin dan anak-anak terlantar dipelihara oleh negara.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-uud-t03-0007",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 36 UUD NRI Tahun 1945 mengatur bahwa bahasa negara ialah ...",
+   "opsi": [
+    "bahasa Indonesia",
+    "bahasa Melayu",
+    "bahasa Jawa",
+    "bahasa daerah masing-masing",
+    "bahasa Inggris"
+   ],
+   "kunci": 0,
+   "pembahasan": "Bahasa negara ialah Bahasa Indonesia.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-uud-t03-0008",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 25A UUD NRI Tahun 1945 menyatakan Negara Kesatuan Republik Indonesia adalah negara ...",
+   "opsi": [
+    "kepulauan yang berciri nusantara",
+    "kontinental",
+    "maritim murni",
+    "federal",
+    "persemakmuran"
+   ],
+   "kunci": 0,
+   "pembahasan": "Indonesia adalah negara kepulauan yang berciri nusantara.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-belanega-t03-0001",
+   "kategori": "TWK",
+   "subtema": "Bela Negara",
+   "soal": "Hari Bela Negara diperingati setiap tanggal ...",
+   "opsi": [
+    "19 Desember",
+    "17 Agustus",
+    "5 Oktober",
+    "10 November",
+    "27 Desember"
+   ],
+   "kunci": 0,
+   "pembahasan": "Mengenang pembentukan PDRI pada 19 Desember 1948.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  }
+ ]
+}

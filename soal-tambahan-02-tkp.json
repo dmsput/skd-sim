@@ -1,0 +1,558 @@
+{
+ "versi": 1,
+ "catatan": "Soal TKP tambahan orisinal. Skor opsi adalah penilaian penulis; semua terverifikasi:false.",
+ "soal": [
+  {
+   "id": "tkp-t02-0001",
+   "kategori": "TKP",
+   "subtema": "Disiplin Waktu",
+   "soal": "Rapat berlangsung jauh melewati jadwal, sementara Anda punya pekerjaan mendesak yang harus selesai hari ini. Sikap Anda ...",
+   "opsi": [
+    "Meninggalkan rapat tanpa pamit",
+    "Mengerjakan pekerjaan di laptop selama rapat",
+    "Menyampaikan kepada pimpinan rapat dengan sopan bahwa ada tenggat, menanyakan apakah bisa izin lebih dulu, lalu mengatur ulang jadwal kerja",
+    "Tetap mengikuti rapat dan menyelesaikan pekerjaan sampai larut tanpa memberi tahu siapa pun",
+    "Meminta rekan mengerjakan tugas itu tanpa izin atasan"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    3,
+    2
+   ],
+   "pembahasan": "Akuntabel: berkomunikasi dan mengatur prioritas.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0002",
+   "kategori": "TKP",
+   "subtema": "Disiplin",
+   "soal": "Seorang rekan sering terlambat sehingga pekerjaan tim tertunda. Sikap Anda ...",
+   "opsi": [
+    "Membicarakannya dengan rekan lain",
+    "Melaporkannya ke atasan tanpa bicara dengan yang bersangkutan",
+    "Mengerjakan bagiannya diam-diam tanpa pernah menegur",
+    "Berbicara secara pribadi dan baik-baik, menanyakan kendalanya, lalu melapor ke atasan bila tidak berubah",
+    "Menegurnya keras di depan tim"
+   ],
+   "skor": [
+    1,
+    3,
+    2,
+    5,
+    2
+   ],
+   "pembahasan": "Harmonis: menegur dengan cara baik, eskalasi bila perlu.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0003",
+   "kategori": "TKP",
+   "subtema": "Integritas",
+   "soal": "Anda melihat rekan memakai kendaraan dinas untuk keperluan pribadi akhir pekan. Sikap Anda ...",
+   "opsi": [
+    "Membiarkan karena tidak ingin ribut",
+    "Mengingatkan secara pribadi tentang aturan penggunaan aset negara dan melaporkan lewat jalur resmi bila terulang",
+    "Memotret dan menyebarkannya di grup kantor",
+    "Ikut memakai kendaraan itu bila diajak",
+    "Mengomentarinya di media sosial"
+   ],
+   "skor": [
+    2,
+    5,
+    1,
+    1,
+    1
+   ],
+   "pembahasan": "Akuntabel dan berintegritas dalam menjaga aset negara.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0004",
+   "kategori": "TKP",
+   "subtema": "Inovasi",
+   "soal": "Anda punya ide untuk mempercepat alur layanan di unit Anda. Sikap Anda ...",
+   "opsi": [
+    "Menyimpan ide karena takut dianggap sok pintar",
+    "Menjalankannya sendiri tanpa memberi tahu atasan",
+    "Menyusun usulan singkat dengan data dan manfaatnya, lalu menyampaikannya kepada atasan dan siap mengujinya",
+    "Menyampaikan ide secara lisan sekali lalu tidak menindaklanjuti",
+    "Menunggu atasan bertanya"
+   ],
+   "skor": [
+    2,
+    1,
+    5,
+    3,
+    2
+   ],
+   "pembahasan": "Kompeten dan inisiatif dengan jalur yang benar.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0005",
+   "kategori": "TKP",
+   "subtema": "Pelayanan",
+   "soal": "Seorang warga mengkritik layanan kantor Anda dengan nada keras di media sosial. Sikap Anda ...",
+   "opsi": [
+    "Membalas dengan nada yang sama",
+    "Mengabaikannya",
+    "Menghapus komentar yang tidak menyenangkan",
+    "Melaporkan kritik itu kepada atasan atau unit humas, lalu menanggapi dengan sopan dan menawarkan penyelesaian lewat kanal resmi",
+    "Mengajak rekan menyerang akun tersebut"
+   ],
+   "skor": [
+    1,
+    2,
+    2,
+    5,
+    1
+   ],
+   "pembahasan": "Berorientasi pelayanan: menanggapi dengan tenang dan terarah.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0006",
+   "kategori": "TKP",
+   "subtema": "Integritas",
+   "soal": "Menjelang akhir tahun, ada sisa anggaran dan ada ajakan untuk membeli barang yang sebenarnya tidak dibutuhkan agar anggaran terserap. Sikap Anda ...",
+   "opsi": [
+    "Ikut membeli agar anggaran habis",
+    "Membiarkan rekan membeli",
+    "Menyampaikan bahwa belanja harus sesuai kebutuhan, mengusulkan penggunaan yang bermanfaat atau pengembalian sesuai aturan, dan berkonsultasi dengan atasan",
+    "Membeli barang yang masih agak berguna",
+    "Menolak ikut tetapi tidak menyampaikan apa pun"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    2,
+    3
+   ],
+   "pembahasan": "Akuntabel: pengelolaan anggaran yang efisien dan sesuai aturan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0007",
+   "kategori": "TKP",
+   "subtema": "Kompetensi",
+   "soal": "Anda mendapat tugas baru yang belum Anda kuasai dengan tenggat yang ketat. Sikap Anda ...",
+   "opsi": [
+    "Menolak karena belum menguasai",
+    "Mengerjakan seadanya tanpa bertanya",
+    "Mengerjakan sambil bertanya kepada yang berpengalaman, mempelajari panduan, dan melaporkan kemajuan kepada atasan",
+    "Menyerahkannya kepada rekan",
+    "Meminta perpanjangan waktu tanpa mencoba"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    1,
+    3
+   ],
+   "pembahasan": "Kompeten: belajar cepat dan transparan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0008",
+   "kategori": "TKP",
+   "subtema": "Etika Digital",
+   "soal": "Seorang rekan membagikan berita yang belum tentu benar di grup kantor. Sikap Anda ...",
+   "opsi": [
+    "Ikut membagikan agar semua tahu",
+    "Mengabaikan",
+    "Membalas bahwa berita itu bohong tanpa bukti",
+    "Memeriksa kebenarannya di sumber tepercaya, lalu menyampaikan hasilnya dengan sopan dan mengajak tidak menyebarkan sebelum jelas",
+    "Keluar dari grup"
+   ],
+   "skor": [
+    1,
+    3,
+    2,
+    5,
+    2
+   ],
+   "pembahasan": "Akuntabel dan harmonis di ruang digital.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0009",
+   "kategori": "TKP",
+   "subtema": "Akuntabilitas",
+   "soal": "Pimpinan meminta laporan cepat, tetapi data yang Anda miliki belum lengkap. Sikap Anda ...",
+   "opsi": [
+    "Mengarang data agar laporan lengkap",
+    "Menyerahkan laporan tanpa memberi tahu data belum lengkap",
+    "Menyerahkan laporan dengan menandai data yang belum lengkap, menjelaskan alasannya, dan menyebutkan kapan data akan dilengkapi",
+    "Menolak membuat laporan sebelum data lengkap",
+    "Menunda sampai pimpinan menanyakan"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    3,
+    2
+   ],
+   "pembahasan": "Akuntabel: jujur tentang keterbatasan data.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0010",
+   "kategori": "TKP",
+   "subtema": "Harmonis",
+   "soal": "Anda melihat seorang rekan diperlakukan tidak adil dan diejek oleh sebagian rekan karena latar belakangnya. Sikap Anda ...",
+   "opsi": [
+    "Ikut tertawa agar diterima",
+    "Diam karena bukan urusan Anda",
+    "Menegur pelakunya dengan baik dan mendukung rekan tersebut, serta melapor kepada atasan atau unit terkait bila berlanjut",
+    "Menyebarkan kejadian itu ke media sosial",
+    "Menyarankan rekan itu agar mengabaikan saja"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    1,
+    3
+   ],
+   "pembahasan": "Harmonis: menghargai keberagaman.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0011",
+   "kategori": "TKP",
+   "subtema": "Kerja Sama",
+   "soal": "Anda berbeda pendapat dengan rekan satu tim soal metode kerja. Sikap Anda ...",
+   "opsi": [
+    "Mempertahankan pendapat tanpa mendengar",
+    "Mengalah tanpa berbicara meski yakin ada masalah",
+    "Mengadu kepada atasan sebelum berdiskusi",
+    "Mendengarkan alasan rekan, menyampaikan alasan Anda dengan data, dan mencari kesepakatan atau meminta arahan atasan bila buntu",
+    "Mengerjakan dengan cara Anda sendiri tanpa memberi tahu"
+   ],
+   "skor": [
+    2,
+    3,
+    2,
+    5,
+    1
+   ],
+   "pembahasan": "Kolaboratif: diskusi berbasis data.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0012",
+   "kategori": "TKP",
+   "subtema": "Pengembangan Diri",
+   "soal": "Pelatihan wajib bertepatan dengan hari ketika Anda punya pekerjaan penting. Sikap Anda ...",
+   "opsi": [
+    "Tidak mengikuti pelatihan",
+    "Mengikuti pelatihan dan mengabaikan pekerjaan",
+    "Mengikuti pelatihan sambil mengerjakan pekerjaan secara sembunyi-sembunyi",
+    "Mengomunikasikan ke atasan, mengatur pembagian tugas atau mendahulukan bagian yang mendesak, lalu mengikuti pelatihan sepenuhnya",
+    "Meminta orang lain mengikuti pelatihan atas nama Anda"
+   ],
+   "skor": [
+    2,
+    3,
+    2,
+    5,
+    1
+   ],
+   "pembahasan": "Kompeten dan akuntabel: perencanaan dan komunikasi.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0013",
+   "kategori": "TKP",
+   "subtema": "Pelayanan",
+   "soal": "Seorang warga lanjut usia kesulitan memakai aplikasi layanan daring di kantor Anda. Sikap Anda ...",
+   "opsi": [
+    "Menyuruhnya meminta bantuan anaknya",
+    "Membantu sabar langkah demi langkah dan menjelaskan alternatif layanan langsung, lalu mencatat kendala untuk perbaikan",
+    "Membantu seadanya karena antrean panjang",
+    "Menyuruhnya membaca petunjuk di dinding",
+    "Meminta rekan lain yang melayani"
+   ],
+   "skor": [
+    1,
+    5,
+    3,
+    1,
+    2
+   ],
+   "pembahasan": "Berorientasi pelayanan: inklusif dan sabar.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0014",
+   "kategori": "TKP",
+   "subtema": "Adaptasi",
+   "soal": "Seorang pegawai senior enggan memakai sistem aplikasi baru di unit Anda. Sikap Anda ...",
+   "opsi": [
+    "Mengejeknya karena gaptek",
+    "Mengerjakan bagiannya tanpa pernah mengajaknya",
+    "Menawarkan pendampingan dengan sabar, menunjukkan manfaat sistem baru, dan menghormati pengalamannya",
+    "Melaporkannya ke atasan sebagai penghambat",
+    "Membiarkannya sampai ia belajar sendiri"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    3,
+    2
+   ],
+   "pembahasan": "Kolaboratif dan harmonis.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0015",
+   "kategori": "TKP",
+   "subtema": "Adaptasi",
+   "soal": "Anda dipindahkan ke unit lain yang tidak sesuai minat Anda. Sikap Anda ...",
+   "opsi": [
+    "Mengajukan keberatan berulang tanpa mencoba bekerja",
+    "Menerima dengan bersungut-sungut",
+    "Mempelajari tugas baru, menunjukkan kinerja, dan mendiskusikan pengembangan kompetensi dengan atasan",
+    "Bekerja seperlunya",
+    "Menunggu dipindahkan kembali"
+   ],
+   "skor": [
+    2,
+    3,
+    5,
+    1,
+    1
+   ],
+   "pembahasan": "Adaptif dan loyal.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0016",
+   "kategori": "TKP",
+   "subtema": "Akuntabilitas",
+   "soal": "Anda menemukan dokumen penting tercecer di ruang umum. Sikap Anda ...",
+   "opsi": [
+    "Membiarkannya",
+    "Membawanya pulang agar aman",
+    "Mengamankan dokumen, mencari tahu pemiliknya atau unit yang berwenang, dan menyerahkannya sambil melapor sesuai prosedur",
+    "Memfoto isinya untuk dibaca",
+    "Menaruhnya di meja orang yang mungkin memilikinya tanpa memberi tahu"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    1,
+    3
+   ],
+   "pembahasan": "Akuntabel: menjaga informasi dan aset.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0017",
+   "kategori": "TKP",
+   "subtema": "Integritas",
+   "soal": "Rekan Anda meminta bantuan mengerjakan urusan pribadinya pada jam kerja. Sikap Anda ...",
+   "opsi": [
+    "Membantu karena sungkan",
+    "Membantu sambil meminta imbalan",
+    "Menolak dengan sopan karena jam kerja untuk tugas kantor, dan menawarkan bantuan di luar jam kerja bila memungkinkan",
+    "Menolak dengan ketus",
+    "Melaporkan langsung ke atasan tanpa bicara"
+   ],
+   "skor": [
+    1,
+    1,
+    5,
+    3,
+    2
+   ],
+   "pembahasan": "Berintegritas: tidak memakai waktu kerja untuk urusan pribadi.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0018",
+   "kategori": "TKP",
+   "subtema": "Kolaborasi",
+   "soal": "Anda dipuji atasan atas hasil kerja yang sebenarnya dikerjakan bersama tim. Sikap Anda ...",
+   "opsi": [
+    "Menerima pujian itu sendiri",
+    "Diam saja",
+    "Menyampaikan terima kasih dan menjelaskan kontribusi anggota tim, sambil menyebut peran masing-masing",
+    "Menolak pujian dengan kasar",
+    "Menyebut hanya sebagian anggota tim"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    2,
+    3
+   ],
+   "pembahasan": "Kolaboratif dan jujur mengakui kontribusi orang lain.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0019",
+   "kategori": "TKP",
+   "subtema": "Loyalitas",
+   "soal": "Anda menganggap sebuah kebijakan kantor kurang adil. Sikap Anda ...",
+   "opsi": [
+    "Menolak menjalankannya",
+    "Menjalankannya sambil menyebarkan ketidakpuasan",
+    "Menjalankannya sesuai aturan sambil menyampaikan masukan dan alasan melalui jalur resmi",
+    "Mengeluh di media sosial",
+    "Menjalankan sebagian saja"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    1,
+    2
+   ],
+   "pembahasan": "Loyal tanpa menghilangkan hak menyampaikan masukan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0020",
+   "kategori": "TKP",
+   "subtema": "Tanggap Darurat",
+   "soal": "Alarm kebakaran berbunyi saat jam kerja. Sikap Anda ...",
+   "opsi": [
+    "Menyelesaikan pekerjaan dulu",
+    "Mengikuti prosedur evakuasi, membantu rekan yang membutuhkan bantuan, dan berkumpul di titik kumpul",
+    "Mengambil semua barang pribadi lebih dulu",
+    "Mencari tahu penyebabnya sebelum keluar",
+    "Menunggu perintah rekan lain"
+   ],
+   "skor": [
+    1,
+    5,
+    2,
+    2,
+    3
+   ],
+   "pembahasan": "Taat prosedur keselamatan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0021",
+   "kategori": "TKP",
+   "subtema": "Pelayanan",
+   "soal": "Jaringan internet terganggu saat layanan daring sedang ramai. Sikap Anda ...",
+   "opsi": [
+    "Menutup layanan tanpa pengumuman",
+    "Menyalahkan penyedia jaringan kepada warga",
+    "Mengumumkan gangguan kepada warga, menawarkan layanan manual atau jadwal ulang, dan melaporkan gangguan ke unit teknis",
+    "Menunggu sampai jaringan pulih",
+    "Melayani semampunya tanpa penjelasan"
+   ],
+   "skor": [
+    1,
+    2,
+    5,
+    3,
+    2
+   ],
+   "pembahasan": "Berorientasi pelayanan: solusi alternatif dan transparan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0022",
+   "kategori": "TKP",
+   "subtema": "Integritas",
+   "soal": "Rekan mengajak Anda menaikkan nilai biaya perjalanan dinas agar mendapat selisih. Sikap Anda ...",
+   "opsi": [
+    "Ikut agar tidak dikucilkan",
+    "Menolak dan mengingatkan bahwa itu pelanggaran, serta melaporkannya lewat jalur pelaporan resmi",
+    "Menolak tetapi tidak melapor",
+    "Menyetujui asalnya kecil",
+    "Pura-pura tidak mendengar"
+   ],
+   "skor": [
+    1,
+    5,
+    3,
+    1,
+    2
+   ],
+   "pembahasan": "Integritas: menolak kecurangan dan melaporkannya.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0023",
+   "kategori": "TKP",
+   "subtema": "Pelayanan",
+   "soal": "Seorang pemohon dengan disabilitas netra membutuhkan layanan di unit Anda. Sikap Anda ...",
+   "opsi": [
+    "Menyuruhnya datang bersama pendamping",
+    "Meminta rekan lain melayani",
+    "Menanyakan bantuan yang dibutuhkan, membacakan dan menjelaskan dokumen, serta memastikan ia memahami prosesnya",
+    "Melayani seperti biasa tanpa menyesuaikan",
+    "Menyarankannya memakai layanan daring"
+   ],
+   "skor": [
+    2,
+    2,
+    5,
+    1,
+    3
+   ],
+   "pembahasan": "Berorientasi pelayanan: inklusif.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tkp-t02-0024",
+   "kategori": "TKP",
+   "subtema": "Kinerja",
+   "soal": "Target kinerja unit Anda tahun ini terasa terlalu tinggi. Sikap Anda ...",
+   "opsi": [
+    "Mengerjakan seadanya karena tidak realistis",
+    "Mengeluh kepada rekan",
+    "Menyusun rencana kerja, mengidentifikasi hambatan dengan data, dan mendiskusikannya dengan atasan sambil tetap bekerja maksimal",
+    "Memanipulasi laporan agar terlihat tercapai",
+    "Meminta target diturunkan tanpa alasan"
+   ],
+   "skor": [
+    2,
+    2,
+    5,
+    1,
+    3
+   ],
+   "pembahasan": "Akuntabel dan kompeten: bekerja maksimal dan transparan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  }
+ ]
+}

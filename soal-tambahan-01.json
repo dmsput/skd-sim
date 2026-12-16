@@ -1,0 +1,1643 @@
+{
+ "versi": 1,
+ "catatan": "Soal tambahan orisinal. Numerik dihitung otomatis; sisanya ditulis tangan. Semua terverifikasi:false - cek sendiri sebelum dipercaya.",
+ "soal": [
+  {
+   "id": "tiu-num-t01-0001",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 8, 15, 22, 29, 36, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "49",
+    "52",
+    "43",
+    "46",
+    "58"
+   ],
+   "kunci": 2,
+   "pembahasan": "Deret aritmetika dengan beda 7: 36 + 7 = 43.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0002",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 2, 4, 8, 16, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "36",
+    "28",
+    "34",
+    "32",
+    "40"
+   ],
+   "kunci": 3,
+   "pembahasan": "Setiap suku dikalikan 2: 16 x 2 = 32.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0003",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 1, 4, 10, 19, 31, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "52",
+    "43",
+    "49",
+    "46",
+    "58"
+   ],
+   "kunci": 3,
+   "pembahasan": "Selisih antar suku bertambah 3 setiap langkah (3, 6, 9, ...). Selisih berikutnya 15: 31 + 15 = 46.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0004",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 3, 6, 11, 18, 27, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "36",
+    "48",
+    "34",
+    "46",
+    "38"
+   ],
+   "kunci": 4,
+   "pembahasan": "Pola n kuadrat + 2: 6^2 + 2 = 38.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0005",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 2, 42, 6, 39, 10, 36, 14, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "33",
+    "27",
+    "25",
+    "31",
+    "39"
+   ],
+   "kunci": 0,
+   "pembahasan": "Deret berselang-seling. Suku ganjil naik 4 (2, 6, ...). Suku genap turun 3 (42, 39, ...). Suku berikutnya: 36 - 3 = 33.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0006",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 4, 4, 8, 12, 20, 32, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "46",
+    "61",
+    "40",
+    "52",
+    "64"
+   ],
+   "kunci": 3,
+   "pembahasan": "Setiap suku adalah jumlah dua suku sebelumnya: 20 + 32 = 52.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0007",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 102, 93, 84, 75, 66, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "57",
+    "54",
+    "63",
+    "66",
+    "72"
+   ],
+   "kunci": 0,
+   "pembahasan": "Deret aritmetika menurun dengan beda -9: 66 - 9 = 57.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0008",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 15, 23, 31, 39, 47, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "52",
+    "43",
+    "58",
+    "70",
+    "55"
+   ],
+   "kunci": 4,
+   "pembahasan": "Deret aritmetika dengan beda 8: 47 + 8 = 55.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0009",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 4, 12, 36, 108, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "324",
+    "343",
+    "381",
+    "362",
+    "286"
+   ],
+   "kunci": 0,
+   "pembahasan": "Setiap suku dikalikan 3: 108 x 3 = 324.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0010",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 7, 9, 12, 16, 21, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "31",
+    "23",
+    "33",
+    "27",
+    "25"
+   ],
+   "kunci": 3,
+   "pembahasan": "Selisih antar suku bertambah 1 setiap langkah (2, 3, 4, ...). Selisih berikutnya 6: 21 + 6 = 27.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0011",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 4, 7, 12, 19, 28, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "35",
+    "33",
+    "41",
+    "43",
+    "39"
+   ],
+   "kunci": 4,
+   "pembahasan": "Pola n kuadrat + 3: 6^2 + 3 = 39.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0012",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 8, 33, 10, 28, 12, 23, 14, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "20",
+    "21",
+    "22",
+    "23",
+    "18"
+   ],
+   "kunci": 4,
+   "pembahasan": "Deret berselang-seling. Suku ganjil naik 2 (8, 10, ...). Suku genap turun 5 (33, 28, ...). Suku berikutnya: 23 - 5 = 18.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0013",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 1, 2, 3, 5, 8, 13, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "22",
+    "17",
+    "24",
+    "26",
+    "21"
+   ],
+   "kunci": 4,
+   "pembahasan": "Setiap suku adalah jumlah dua suku sebelumnya: 8 + 13 = 21.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0014",
+   "kategori": "TIU",
+   "subtema": "Deret Angka",
+   "soal": "Deret: 113, 107, 101, 95, 89, ... Angka berikutnya adalah ...",
+   "opsi": [
+    "63",
+    "103",
+    "78",
+    "83",
+    "68"
+   ],
+   "kunci": 3,
+   "pembahasan": "Deret aritmetika menurun dengan beda -6: 89 - 6 = 83.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0015",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Harga sebuah barang Rp360.000. Setelah diskon 20%, harga yang dibayar adalah ...",
+   "opsi": [
+    "Rp273.000",
+    "Rp288.000",
+    "Rp308.000",
+    "Rp283.000",
+    "Rp313.000"
+   ],
+   "kunci": 1,
+   "pembahasan": "Diskon = 20% x Rp360.000 = Rp72.000. Harga bayar = Rp360.000 - Rp72.000 = Rp288.000.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0016",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Gaji seorang pegawai Rp6.000.000 per bulan. Setelah naik 5%, gajinya menjadi ...",
+   "opsi": [
+    "Rp6.100.000",
+    "Rp6.500.000",
+    "Rp6.300.000",
+    "Rp6.800.000",
+    "Rp6.200.000"
+   ],
+   "kunci": 2,
+   "pembahasan": "Kenaikan = 5% x Rp6.000.000 = Rp300.000. Gaji baru = Rp6.300.000.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0017",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Sebuah kendaraan melaju dengan kecepatan tetap 72 km/jam. Waktu yang diperlukan untuk menempuh 144 km adalah ... jam",
+   "opsi": [
+    "4,5",
+    "3,5",
+    "4",
+    "3",
+    "2"
+   ],
+   "kunci": 4,
+   "pembahasan": "Waktu = jarak / kecepatan = 144 / 72 = 2 jam.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0018",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Nilai empat ujian seorang siswa adalah 77, 72, 86, 76. Agar rata-rata kelima ujiannya 81, nilai ujian kelima harus ...",
+   "opsi": [
+    "76",
+    "118",
+    "82",
+    "94",
+    "106"
+   ],
+   "kunci": 3,
+   "pembahasan": "Jumlah lima nilai = 81 x 5 = 405. Jumlah empat nilai = 311. Nilai kelima = 94.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0019",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Uang 27 ribu rupiah dibagi antara A dan B dengan perbandingan 4 : 5. Bagian A adalah ... ribu rupiah",
+   "opsi": [
+    "8",
+    "12",
+    "16",
+    "11",
+    "9"
+   ],
+   "kunci": 1,
+   "pembahasan": "Satu bagian = 27 / (4 + 5) = 3. Bagian A = 4 x 3 = 12.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0020",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Andi dapat menyelesaikan suatu pekerjaan dalam 10 hari, Budi dalam 15 hari. Jika bekerja bersama, pekerjaan selesai dalam ... hari",
+   "opsi": [
+    "10",
+    "6",
+    "8",
+    "7",
+    "3"
+   ],
+   "kunci": 1,
+   "pembahasan": "Kecepatan gabungan = 1/10 + 1/15 = 25/150. Waktu = 150/25 = 6 hari.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0021",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Umur ayah 3 kali umur anaknya. 3 tahun lagi, jumlah umur mereka 42 tahun. Umur anak sekarang adalah ... tahun",
+   "opsi": [
+    "10",
+    "8",
+    "9",
+    "14",
+    "5"
+   ],
+   "kunci": 2,
+   "pembahasan": "Misal umur anak x. Ayah 3x. (3x + 3) + (x + 3) = 42 -> 4x = 36 -> x = 9.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0022",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Seseorang menabung Rp5.000.000 dengan bunga tunggal 5% per tahun. Bunga yang diperoleh setelah 2 tahun adalah ...",
+   "opsi": [
+    "Rp350.000",
+    "Rp450.000",
+    "Rp400.000",
+    "Rp500.000",
+    "Rp750.000"
+   ],
+   "kunci": 3,
+   "pembahasan": "Bunga = pokok x suku bunga x waktu = Rp5.000.000 x 5% x 2 = Rp500.000.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0023",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Harga sebuah barang Rp80.000. Setelah diskon 40%, harga yang dibayar adalah ...",
+   "opsi": [
+    "Rp33.000",
+    "Rp63.000",
+    "Rp38.000",
+    "Rp58.000",
+    "Rp48.000"
+   ],
+   "kunci": 4,
+   "pembahasan": "Diskon = 40% x Rp80.000 = Rp32.000. Harga bayar = Rp80.000 - Rp32.000 = Rp48.000.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0024",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Gaji seorang pegawai Rp3.000.000 per bulan. Setelah naik 20%, gajinya menjadi ...",
+   "opsi": [
+    "Rp3.300.000",
+    "Rp3.900.000",
+    "Rp3.800.000",
+    "Rp3.600.000",
+    "Rp3.200.000"
+   ],
+   "kunci": 3,
+   "pembahasan": "Kenaikan = 20% x Rp3.000.000 = Rp600.000. Gaji baru = Rp3.600.000.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0025",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Sebuah kendaraan melaju dengan kecepatan tetap 50 km/jam. Waktu yang diperlukan untuk menempuh 125 km adalah ... jam",
+   "opsi": [
+    "2",
+    "2,5",
+    "0,5",
+    "3",
+    "4,5"
+   ],
+   "kunci": 1,
+   "pembahasan": "Waktu = jarak / kecepatan = 125 / 50 = 2,5 jam.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0026",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Nilai empat ujian seorang siswa adalah 85, 85, 74, 86. Agar rata-rata kelima ujiannya 75, nilai ujian kelima harus ...",
+   "opsi": [
+    "51",
+    "45",
+    "36",
+    "39",
+    "33"
+   ],
+   "kunci": 1,
+   "pembahasan": "Jumlah lima nilai = 75 x 5 = 375. Jumlah empat nilai = 330. Nilai kelima = 45.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0027",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Uang 30 ribu rupiah dibagi antara A dan B dengan perbandingan 4 : 6. Bagian B adalah ... ribu rupiah",
+   "opsi": [
+    "18",
+    "14",
+    "22",
+    "23",
+    "17"
+   ],
+   "kunci": 0,
+   "pembahasan": "Satu bagian = 30 / (4 + 6) = 3. Bagian B = 6 x 3 = 18.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0028",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Andi dapat menyelesaikan suatu pekerjaan dalam 6 hari, Budi dalam 3 hari. Jika bekerja bersama, pekerjaan selesai dalam ... hari",
+   "opsi": [
+    "7",
+    "6",
+    "5",
+    "1",
+    "2"
+   ],
+   "kunci": 4,
+   "pembahasan": "Kecepatan gabungan = 1/6 + 1/3 = 9/18. Waktu = 18/9 = 2 hari.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0029",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Umur ayah 4 kali umur anaknya. 3 tahun lagi, jumlah umur mereka 106 tahun. Umur anak sekarang adalah ... tahun",
+   "opsi": [
+    "24",
+    "18",
+    "20",
+    "17",
+    "23"
+   ],
+   "kunci": 2,
+   "pembahasan": "Misal umur anak x. Ayah 4x. (4x + 3) + (x + 3) = 106 -> 5x = 100 -> x = 20.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "tiu-num-t01-0030",
+   "kategori": "TIU",
+   "subtema": "Aritmetika",
+   "soal": "Seseorang menabung Rp2.000.000 dengan bunga tunggal 10% per tahun. Bunga yang diperoleh setelah 2 tahun adalah ...",
+   "opsi": [
+    "Rp250.000",
+    "Rp600.000",
+    "Rp400.000",
+    "Rp200.000",
+    "Rp650.000"
+   ],
+   "kunci": 2,
+   "pembahasan": "Bunga = pokok x suku bunga x waktu = Rp2.000.000 x 10% x 2 = Rp400.000.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false
+  },
+  {
+   "id": "twk-pancasil-t01-0001",
+   "kategori": "TWK",
+   "subtema": "Pancasila",
+   "soal": "Lambang sila ketiga Pancasila adalah ...",
+   "opsi": [
+    "Bintang",
+    "Rantai",
+    "Pohon beringin",
+    "Kepala banteng",
+    "Padi dan kapas"
+   ],
+   "pembahasan": "Sila 1 bintang, sila 2 rantai, sila 3 pohon beringin, sila 4 kepala banteng, sila 5 padi dan kapas.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 2
+  },
+  {
+   "id": "twk-pancasil-t01-0002",
+   "kategori": "TWK",
+   "subtema": "Pancasila",
+   "soal": "Lambang sila keempat Pancasila adalah ...",
+   "opsi": [
+    "Bintang",
+    "Rantai",
+    "Pohon beringin",
+    "Kepala banteng",
+    "Padi dan kapas"
+   ],
+   "pembahasan": "Sila keempat dilambangkan kepala banteng.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 3
+  },
+  {
+   "id": "twk-sejarah-t01-0001",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Hari Lahir Pancasila diperingati setiap tanggal ...",
+   "opsi": [
+    "1 Juni",
+    "17 Agustus",
+    "28 Oktober",
+    "18 Agustus",
+    "22 Juni"
+   ],
+   "pembahasan": "Pidato Soekarno tentang dasar negara pada 1 Juni 1945 menjadi dasar peringatan Hari Lahir Pancasila.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-sejarah-t01-0002",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Hari Kebangkitan Nasional diperingati setiap tanggal ...",
+   "opsi": [
+    "28 Oktober",
+    "20 Mei",
+    "2 Mei",
+    "10 November",
+    "1 Juni"
+   ],
+   "pembahasan": "Berdirinya Budi Utomo pada 20 Mei 1908.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "twk-sejarah-t01-0003",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Hari Pahlawan 10 November memperingati pertempuran di kota ...",
+   "opsi": [
+    "Ambarawa",
+    "Surabaya",
+    "Bandung",
+    "Medan",
+    "Semarang"
+   ],
+   "pembahasan": "Pertempuran 10 November 1945 terjadi di Surabaya.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "twk-uud-t01-0001",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Undang-Undang Dasar 1945 disahkan oleh PPKI pada tanggal ...",
+   "opsi": [
+    "17 Agustus 1945",
+    "18 Agustus 1945",
+    "19 Agustus 1945",
+    "22 Juni 1945",
+    "1 Juni 1945"
+   ],
+   "pembahasan": "PPKI mengesahkan UUD 1945 pada 18 Agustus 1945, sehari setelah proklamasi.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "twk-uud-t01-0002",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Sejak era reformasi, UUD 1945 telah diamandemen sebanyak ... kali.",
+   "opsi": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "pembahasan": "Amandemen dilakukan empat kali pada 1999 sampai 2002.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 2
+  },
+  {
+   "id": "twk-uud-t01-0003",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 33 ayat (3) UUD NRI Tahun 1945 menyatakan bumi, air, dan kekayaan alam dikuasai negara dan dipergunakan untuk ...",
+   "opsi": [
+    "sebesar-besarnya kemakmuran rakyat",
+    "kepentingan pemerintah",
+    "kepentingan investor",
+    "kepentingan daerah masing-masing",
+    "memperkuat pertahanan"
+   ],
+   "pembahasan": "Bunyi pasal: ... dipergunakan untuk sebesar-besar kemakmuran rakyat.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-uud-t01-0004",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 31 ayat (1) UUD NRI Tahun 1945 mengatur hak setiap warga negara untuk ...",
+   "opsi": [
+    "mendapat pekerjaan",
+    "mendapat pendidikan",
+    "memeluk agama",
+    "berserikat",
+    "memilih pemimpin"
+   ],
+   "pembahasan": "Setiap warga negara berhak mendapat pendidikan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "twk-uud-t01-0005",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Menurut UUD NRI Tahun 1945, Presiden dan Wakil Presiden dipilih ...",
+   "opsi": [
+    "oleh MPR",
+    "oleh DPR",
+    "langsung oleh rakyat",
+    "oleh DPD",
+    "oleh Mahkamah Konstitusi"
+   ],
+   "pembahasan": "Pasal 6A ayat (1): dipilih dalam satu pasangan secara langsung oleh rakyat.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 2
+  },
+  {
+   "id": "twk-uud-t01-0006",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Masa jabatan Presiden dan Wakil Presiden menurut UUD NRI Tahun 1945 adalah ...",
+   "opsi": [
+    "lima tahun dan setelahnya dapat dipilih kembali hanya untuk satu kali masa jabatan",
+    "empat tahun dan dapat dipilih kembali tanpa batas",
+    "enam tahun dan tidak dapat dipilih kembali",
+    "lima tahun dan dapat dipilih kembali tanpa batas",
+    "sepuluh tahun"
+   ],
+   "pembahasan": "Pasal 7 UUD NRI Tahun 1945.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-lembagan-t01-0001",
+   "kategori": "TWK",
+   "subtema": "Lembaga Negara",
+   "soal": "Fungsi Dewan Perwakilan Rakyat adalah ...",
+   "opsi": [
+    "legislasi, anggaran, dan pengawasan",
+    "peradilan, anggaran, dan pertahanan",
+    "legislasi, peradilan, dan pertahanan",
+    "eksekusi, legislasi, dan pengawasan",
+    "anggaran, pendidikan, dan kesehatan"
+   ],
+   "pembahasan": "Fungsi DPR: legislasi, anggaran, pengawasan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-lembagan-t01-0002",
+   "kategori": "TWK",
+   "subtema": "Lembaga Negara",
+   "soal": "Majelis Permusyawaratan Rakyat terdiri atas ...",
+   "opsi": [
+    "anggota DPR dan anggota DPD",
+    "anggota DPR dan Presiden",
+    "anggota DPR, DPD, dan DPRD",
+    "anggota DPR dan Mahkamah Agung",
+    "anggota DPR dan kepala daerah"
+   ],
+   "pembahasan": "Pasal 2 ayat (1) UUD NRI Tahun 1945.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-lambangn-t01-0001",
+   "kategori": "TWK",
+   "subtema": "Lambang Negara",
+   "soal": "Lagu kebangsaan Indonesia Raya diciptakan oleh ...",
+   "opsi": [
+    "Ismail Marzuki",
+    "W.R. Supratman",
+    "C. Simanjuntak",
+    "H. Mutahar",
+    "Kusbini"
+   ],
+   "pembahasan": "Indonesia Raya diciptakan W.R. Supratman.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "twk-sejarah-t01-0004",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Salah satu butir Sumpah Pemuda adalah menjunjung bahasa persatuan, yaitu ...",
+   "opsi": [
+    "bahasa Jawa",
+    "bahasa Melayu",
+    "bahasa Indonesia",
+    "bahasa Belanda",
+    "bahasa daerah masing-masing"
+   ],
+   "pembahasan": "Ikrar ketiga: menjunjung bahasa persatuan, bahasa Indonesia.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 2
+  },
+  {
+   "id": "twk-sejarah-t01-0005",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Pengakuan kedaulatan Indonesia oleh Belanda melalui Konferensi Meja Bundar terjadi pada tanggal ...",
+   "opsi": [
+    "17 Agustus 1945",
+    "27 Desember 1949",
+    "5 Juli 1959",
+    "28 Oktober 1928",
+    "21 Mei 1998"
+   ],
+   "pembahasan": "Penyerahan kedaulatan dilakukan 27 Desember 1949.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "twk-sejarah-t01-0006",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Dekrit Presiden 5 Juli 1959 antara lain menyatakan ...",
+   "opsi": [
+    "kembali ke UUD 1945",
+    "berlakunya UUDS 1950",
+    "pembentukan negara federal",
+    "pemilihan umum langsung",
+    "pembentukan MPR hasil pemilu"
+   ],
+   "pembahasan": "Dekrit menetapkan kembali berlakunya UUD 1945 dan membubarkan Konstituante.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-sejarah-t01-0007",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Konferensi Asia-Afrika pertama tahun 1955 diselenggarakan di kota ...",
+   "opsi": [
+    "Jakarta",
+    "Yogyakarta",
+    "Bandung",
+    "Surabaya",
+    "Bogor"
+   ],
+   "pembahasan": "KAA 1955 berlangsung di Bandung.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 2
+  },
+  {
+   "id": "twk-wawasank-t01-0001",
+   "kategori": "TWK",
+   "subtema": "Wawasan Kebangsaan",
+   "soal": "Deklarasi Djuanda 13 Desember 1957 menyatakan bahwa ...",
+   "opsi": [
+    "laut di antara pulau-pulau Indonesia adalah satu kesatuan wilayah",
+    "laut Indonesia hanya tiga mil dari pantai",
+    "Indonesia tidak memiliki laut teritorial",
+    "laut menjadi pemisah antarpulau",
+    "Indonesia menjadi negara federal"
+   ],
+   "pembahasan": "Deklarasi Djuanda menjadi dasar konsep Wawasan Nusantara.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-belanega-t01-0001",
+   "kategori": "TWK",
+   "subtema": "Bela Negara",
+   "soal": "Sistem pertahanan dan keamanan negara Indonesia yang melibatkan seluruh rakyat dan sumber daya nasional dikenal sebagai ...",
+   "opsi": [
+    "Sishankamrata",
+    "Dwifungsi",
+    "Siskamling",
+    "Trisakti",
+    "Hankamnas terbatas"
+   ],
+   "pembahasan": "Sistem Pertahanan dan Keamanan Rakyat Semesta.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-asn-t01-0001",
+   "kategori": "TWK",
+   "subtema": "ASN",
+   "soal": "Undang-undang yang saat ini mengatur Aparatur Sipil Negara adalah ...",
+   "opsi": [
+    "UU Nomor 5 Tahun 2014",
+    "UU Nomor 20 Tahun 2023",
+    "UU Nomor 43 Tahun 1999",
+    "UU Nomor 8 Tahun 1974",
+    "UU Nomor 23 Tahun 2014"
+   ],
+   "pembahasan": "UU Nomor 20 Tahun 2023 tentang ASN menggantikan UU Nomor 5 Tahun 2014. Cek ulang bila ada perubahan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "twk-asn-t01-0002",
+   "kategori": "TWK",
+   "subtema": "ASN",
+   "soal": "Manakah yang BUKAN merupakan nilai dasar ASN BerAKHLAK?",
+   "opsi": [
+    "Akuntabel",
+    "Kompeten",
+    "Harmonis",
+    "Kompetitif",
+    "Adaptif"
+   ],
+   "pembahasan": "BerAKHLAK: Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 3
+  },
+  {
+   "id": "twk-uud-t01-0007",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pasal 1 ayat (1) UUD NRI Tahun 1945 menyatakan Negara Indonesia ialah negara ...",
+   "opsi": [
+    "kesatuan yang berbentuk republik",
+    "federal",
+    "kerajaan",
+    "serikat",
+    "persemakmuran"
+   ],
+   "pembahasan": "Negara Kesatuan berbentuk republik.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-uud-t01-0008",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar, diatur dalam ...",
+   "opsi": [
+    "Pasal 1 ayat (2)",
+    "Pasal 1 ayat (3)",
+    "Pasal 2 ayat (1)",
+    "Pasal 3",
+    "Pasal 33"
+   ],
+   "pembahasan": "Pasal 1 ayat (2) UUD NRI Tahun 1945.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-integrit-t01-0001",
+   "kategori": "TWK",
+   "subtema": "Integritas",
+   "soal": "Gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan kewajiban wajib dilaporkan kepada ...",
+   "opsi": [
+    "Komisi Pemberantasan Korupsi",
+    "Kejaksaan",
+    "Kepolisian",
+    "Badan Pemeriksa Keuangan",
+    "Ombudsman"
+   ],
+   "pembahasan": "Pelaporan gratifikasi dilakukan kepada KPK dalam batas waktu yang ditentukan undang-undang.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-sejarah-t01-0008",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Presiden Soeharto menyatakan berhenti dari jabatannya pada tanggal ...",
+   "opsi": [
+    "21 Mei 1998",
+    "13 Mei 1998",
+    "12 Mei 1998",
+    "1 Juni 1998",
+    "20 Oktober 1999"
+   ],
+   "pembahasan": "Soeharto mundur pada 21 Mei 1998.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "twk-sejarah-t01-0009",
+   "kategori": "TWK",
+   "subtema": "Sejarah",
+   "soal": "Pidato tentang dasar negara bernama Pancasila pada sidang BPUPKI tanggal 1 Juni 1945 disampaikan oleh ...",
+   "opsi": [
+    "Mohammad Yamin",
+    "Soepomo",
+    "Soekarno",
+    "Mohammad Hatta",
+    "Ki Bagus Hadikusumo"
+   ],
+   "pembahasan": "Soekarno berpidato 1 Juni 1945. Yamin 29 Mei, Soepomo 31 Mei.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 2
+  },
+  {
+   "id": "twk-uud-t01-0009",
+   "kategori": "TWK",
+   "subtema": "UUD 1945",
+   "soal": "Pembukaan UUD NRI Tahun 1945 terdiri atas ... alinea.",
+   "opsi": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "pembahasan": "Pembukaan UUD 1945 terdiri atas empat alinea.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-ver-t01-0001",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Sinonim kata AKURAT adalah ...",
+   "opsi": [
+    "keliru",
+    "tepat",
+    "lambat",
+    "kasar",
+    "samar"
+   ],
+   "pembahasan": "Akurat berarti tepat atau teliti.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-ver-t01-0002",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Sinonim kata KOMPETEN adalah ...",
+   "opsi": [
+    "cakap",
+    "malas",
+    "lamban",
+    "ragu",
+    "cemas"
+   ],
+   "pembahasan": "Kompeten berarti cakap atau berwenang.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "tiu-ver-t01-0003",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Sinonim kata FLEKSIBEL adalah ...",
+   "opsi": [
+    "kaku",
+    "luwes",
+    "keras",
+    "rapuh",
+    "berat"
+   ],
+   "pembahasan": "Fleksibel berarti luwes.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-ver-t01-0004",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Sinonim kata INTENSIF adalah ...",
+   "opsi": [
+    "sambil lalu",
+    "sungguh-sungguh",
+    "ringan",
+    "santai",
+    "singkat"
+   ],
+   "pembahasan": "Intensif berarti sungguh-sungguh dan giat.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-ver-t01-0005",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Sinonim kata DEFISIT adalah ...",
+   "opsi": [
+    "kelebihan",
+    "kekurangan",
+    "keseimbangan",
+    "keuntungan",
+    "kelancaran"
+   ],
+   "pembahasan": "Defisit berarti kekurangan (terutama anggaran).",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-ver-t01-0006",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Antonim kata EKSPLISIT adalah ...",
+   "opsi": [
+    "jelas",
+    "terus terang",
+    "implisit",
+    "nyata",
+    "lugas"
+   ],
+   "pembahasan": "Eksplisit (terus terang) berlawanan dengan implisit (tersirat).",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 2
+  },
+  {
+   "id": "tiu-ver-t01-0007",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Antonim kata SURPLUS adalah ...",
+   "opsi": [
+    "kelebihan",
+    "defisit",
+    "cadangan",
+    "laba",
+    "stok"
+   ],
+   "pembahasan": "Surplus (kelebihan) berlawanan dengan defisit.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-ver-t01-0008",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Antonim kata ABSTRAK adalah ...",
+   "opsi": [
+    "rumit",
+    "konkret",
+    "samar",
+    "ide",
+    "teori"
+   ],
+   "pembahasan": "Abstrak berlawanan dengan konkret.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-ver-t01-0009",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Antonim kata KOLEKTIF adalah ...",
+   "opsi": [
+    "bersama",
+    "gabungan",
+    "perseorangan",
+    "umum",
+    "massal"
+   ],
+   "pembahasan": "Kolektif (bersama-sama) berlawanan dengan perseorangan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 2
+  },
+  {
+   "id": "tiu-ver-t01-0010",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Pilot : pesawat = masinis : ...",
+   "opsi": [
+    "kereta api",
+    "stasiun",
+    "rel",
+    "tiket",
+    "penumpang"
+   ],
+   "pembahasan": "Pilot mengemudikan pesawat, masinis mengemudikan kereta api.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "tiu-ver-t01-0011",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Hakim : pengadilan = dosen : ...",
+   "opsi": [
+    "mahasiswa",
+    "kampus",
+    "buku",
+    "skripsi",
+    "nilai"
+   ],
+   "pembahasan": "Profesi dan tempat kerja.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-ver-t01-0012",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Sepatu : kaki = topi : ...",
+   "opsi": [
+    "rambut",
+    "kepala",
+    "wajah",
+    "tangan",
+    "leher"
+   ],
+   "pembahasan": "Benda dan bagian tubuh tempat memakainya.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-ver-t01-0013",
+   "kategori": "TIU",
+   "subtema": "Verbal",
+   "soal": "Termometer : suhu = penggaris : ...",
+   "opsi": [
+    "berat",
+    "panjang",
+    "waktu",
+    "isi",
+    "tekanan"
+   ],
+   "pembahasan": "Alat ukur dan besaran yang diukur.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-log-t01-0001",
+   "kategori": "TIU",
+   "subtema": "Logika",
+   "soal": "Semua mamalia bernapas dengan paru-paru. Paus adalah mamalia. Kesimpulan yang tepat adalah ...",
+   "opsi": [
+    "Paus bernapas dengan insang",
+    "Paus bernapas dengan paru-paru",
+    "Semua yang bernapas dengan paru-paru adalah paus",
+    "Sebagian mamalia tidak bernapas dengan paru-paru",
+    "Paus bukan mamalia"
+   ],
+   "pembahasan": "Semua A adalah B, C adalah A, maka C adalah B.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-log-t01-0002",
+   "kategori": "TIU",
+   "subtema": "Logika",
+   "soal": "Jika rajin belajar maka lulus ujian. Andi tidak lulus ujian. Kesimpulan yang tepat adalah ...",
+   "opsi": [
+    "Andi rajin belajar",
+    "Andi tidak rajin belajar",
+    "Andi mungkin rajin belajar",
+    "Andi pasti lulus ujian berikutnya",
+    "Tidak dapat disimpulkan"
+   ],
+   "pembahasan": "Modus tollens: jika P maka Q; tidak Q; maka tidak P.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-log-t01-0003",
+   "kategori": "TIU",
+   "subtema": "Logika",
+   "soal": "Sebagian pegawai adalah sarjana. Semua sarjana berpikir kritis. Kesimpulan yang tepat adalah ...",
+   "opsi": [
+    "Semua pegawai berpikir kritis",
+    "Sebagian pegawai berpikir kritis",
+    "Tidak ada pegawai yang berpikir kritis",
+    "Semua yang berpikir kritis adalah pegawai",
+    "Sebagian pegawai bukan sarjana"
+   ],
+   "pembahasan": "Sebagian P adalah S, semua S adalah T, maka sebagian P adalah T.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 1
+  },
+  {
+   "id": "tiu-log-t01-0004",
+   "kategori": "TIU",
+   "subtema": "Logika",
+   "soal": "Ani lebih tinggi dari Budi. Budi lebih tinggi dari Citra. Siapakah yang paling pendek?",
+   "opsi": [
+    "Ani",
+    "Budi",
+    "Citra",
+    "Ani dan Budi sama",
+    "Tidak dapat ditentukan"
+   ],
+   "pembahasan": "Urutan tinggi: Ani > Budi > Citra.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 2
+  },
+  {
+   "id": "tiu-log-t01-0005",
+   "kategori": "TIU",
+   "subtema": "Logika",
+   "soal": "Dina lebih berat dari Eko. Fani lebih ringan dari Eko. Siapakah yang paling berat?",
+   "opsi": [
+    "Dina",
+    "Eko",
+    "Fani",
+    "Eko dan Fani sama",
+    "Tidak dapat ditentukan"
+   ],
+   "pembahasan": "Urutan berat: Dina > Eko > Fani.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "kunci": 0
+  },
+  {
+   "id": "tkp-pelayana-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Pelayanan",
+   "soal": "Seorang warga meminta layanan yang bukan wewenang unit Anda. Sikap Anda ...",
+   "opsi": [
+    "Menolak tanpa penjelasan",
+    "Menyuruhnya mencari sendiri ke unit lain",
+    "Menjelaskan alasannya, mengarahkan ke unit yang berwenang dengan informasi jelas, dan membantu menghubungi bila perlu",
+    "Menjelaskan alasannya lalu mempersilakan ia pergi",
+    "Menerima permintaannya lalu meneruskannya tanpa memberi tahu warga"
+   ],
+   "pembahasan": "Berorientasi pelayanan: jelas, membantu, dan tuntas.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    2,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "tkp-integrit-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Integritas",
+   "soal": "Seorang pemohon izin memberi bingkisan sebagai ucapan terima kasih setelah layanan selesai. Sikap Anda ...",
+   "opsi": [
+    "Menerima karena layanan sudah selesai",
+    "Menerima lalu membaginya ke rekan kerja",
+    "Menolak dengan sopan, menjelaskan aturan gratifikasi, dan melapor ke unit pengendali gratifikasi bila sudah telanjur diterima",
+    "Menolak dengan sopan",
+    "Menolak sambil menegur pemohon di depan umum"
+   ],
+   "pembahasan": "Integritas: menolak dan melaporkan gratifikasi sesuai aturan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    2,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "tkp-kerahasi-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Kerahasiaan",
+   "soal": "Rekan dari instansi lain meminta data pribadi pemohon lewat pesan singkat. Sikap Anda ...",
+   "opsi": [
+    "Mengirim data agar cepat selesai",
+    "Mengirim sebagian data saja",
+    "Menolak dan mengarahkan permintaan lewat prosedur resmi secara tertulis",
+    "Menolak tanpa menjelaskan",
+    "Menanyakan keperluan lalu mengirim bila alasannya masuk akal"
+   ],
+   "pembahasan": "Akuntabel: menjaga data pribadi dan mengikuti prosedur.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    2,
+    5,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "tkp-akuntabi-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Akuntabilitas",
+   "soal": "Anda keliru menginput data yang sudah diproses. Sikap Anda ...",
+   "opsi": [
+    "Menyalahkan sistem yang bermasalah",
+    "Menunggu sampai tidak ada yang menyadari",
+    "Segera melapor ke atasan, menjelaskan, memperbaiki, dan mencegah terulang",
+    "Memperbaiki diam-diam tanpa memberi tahu",
+    "Memperbaiki dan melapor setelah ada yang menanyakan"
+   ],
+   "pembahasan": "Akuntabel: mengakui kesalahan dan memperbaikinya secara terbuka.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    2,
+    1,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "tkp-kolabora-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Kolaborasi",
+   "soal": "Pegawai baru di unit Anda kesulitan memahami pekerjaan. Sikap Anda ...",
+   "opsi": [
+    "Membiarkan ia belajar sendiri",
+    "Memberi tahu atasan bahwa ia lambat",
+    "Menunjukkan alur kerja, menjawab pertanyaannya, dan memberi umpan balik secara berkala",
+    "Menjawab hanya bila ia bertanya",
+    "Memberi panduan tertulis lalu tidak memantau"
+   ],
+   "pembahasan": "Kolaboratif dan harmonis: membimbing rekan baru.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    2,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "tkp-adaptasi-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Adaptasi",
+   "soal": "Prosedur kerja berubah mendadak dan terasa merepotkan. Sikap Anda ...",
+   "opsi": [
+    "Tetap memakai prosedur lama",
+    "Mengikuti sambil mengeluh kepada rekan",
+    "Memahami alasan perubahan, mengikuti, dan memberi masukan lewat jalur resmi",
+    "Menunda mengikuti sampai ada sanksi",
+    "Mengikuti tanpa bertanya meski belum paham"
+   ],
+   "pembahasan": "Adaptif: menerima perubahan dan menyalurkan masukan dengan benar.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    3,
+    5,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "tkp-dinas-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Dinas",
+   "soal": "Anda ditugaskan dinas luar kota pada hari yang sama dengan acara keluarga. Sikap Anda ...",
+   "opsi": [
+    "Menolak penugasan",
+    "Berangkat tanpa memberi tahu keluarga",
+    "Menyampaikan kendala kepada atasan, mencari solusi (misalnya tukar jadwal bila mungkin), lalu melaksanakan tugas dan menjelaskan kepada keluarga",
+    "Berangkat sambil mengeluh",
+    "Meminta rekan menggantikan tanpa persetujuan atasan"
+   ],
+   "pembahasan": "Loyal dan profesional dengan tetap berkomunikasi.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    3,
+    5,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "tkp-kritik-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Kritik",
+   "soal": "Atasan mengkritik hasil kerja Anda di depan rekan. Sikap Anda ...",
+   "opsi": [
+    "Membantah saat itu juga",
+    "Diam dan menyimpan dendam",
+    "Mendengarkan, mencatat poin perbaikan, memperbaiki, dan berdiskusi pribadi bila ada hal yang perlu diluruskan",
+    "Mengeluh kepada rekan sesudahnya",
+    "Menerima kritik tetapi tidak memperbaiki"
+   ],
+   "pembahasan": "Kompeten: terbuka terhadap masukan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    2,
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "tkp-priorita-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Prioritas",
+   "soal": "Dua tugas dengan tenggat sama datang bersamaan. Sikap Anda ...",
+   "opsi": [
+    "Mengerjakan yang lebih mudah dan mengabaikan yang lain",
+    "Mengerjakan keduanya sekaligus tanpa rencana",
+    "Menyusun prioritas, mengomunikasikan jadwal kepada atasan, dan meminta bantuan bila perlu",
+    "Menunda keduanya sampai ada arahan",
+    "Menyerahkan salah satunya ke rekan tanpa izin"
+   ],
+   "pembahasan": "Berorientasi pelayanan dan akuntabel: perencanaan dan komunikasi.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    2,
+    3,
+    5,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "tkp-kerjasam-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Kerja Sama",
+   "soal": "Rekan Anda sakit sementara tugasnya mendesak. Sikap Anda ...",
+   "opsi": [
+    "Mengabaikan karena bukan tugas Anda",
+    "Mengerjakan seluruhnya tanpa memberi tahu atasan",
+    "Membantu sesuai kapasitas dan berkoordinasi dengan atasan agar tugas tetap berjalan",
+    "Menyarankan rekan itu tetap masuk",
+    "Meminta atasan mencari orang lain"
+   ],
+   "pembahasan": "Kolaboratif dan harmonis.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    3,
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "tkp-inisiati-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Inisiatif",
+   "soal": "Fasilitas kantor, seperti lampu ruangan, sering dibiarkan menyala saat tidak dipakai. Sikap Anda ...",
+   "opsi": [
+    "Membiarkan karena bukan tanggung jawab Anda",
+    "Mengeluh kepada rekan",
+    "Mematikan bila melihatnya dan mengusulkan pengingat atau aturan sederhana kepada atasan",
+    "Menegur pegawai yang lupa dengan keras",
+    "Melapor ke atasan tanpa berbuat apa pun"
+   ],
+   "pembahasan": "Inisiatif dan tanggung jawab terhadap aset negara.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    2,
+    5,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "tkp-kepemimp-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Kepemimpinan",
+   "soal": "Anda memimpin tim kecil yang sebagian anggotanya lebih senior. Sikap Anda ...",
+   "opsi": [
+    "Memerintah tanpa meminta pendapat",
+    "Menyerahkan keputusan kepada senior",
+    "Menghormati pengalaman senior, meminta masukan, dan membagi tugas sesuai kompetensi",
+    "Menghindari berinteraksi dengan senior",
+    "Mengambil semua keputusan sendiri agar cepat"
+   ],
+   "pembahasan": "Harmonis dan kompeten.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    2,
+    3,
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "tkp-etikadig-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Etika Digital",
+   "soal": "Anda ingin mengunggah foto kegiatan kantor yang memperlihatkan dokumen internal di media sosial. Sikap Anda ...",
+   "opsi": [
+    "Mengunggah karena foto tersebut menarik",
+    "Mengunggah setelah menyamarkan sedikit dokumennya",
+    "Tidak mengunggah dokumen internal dan memeriksa aturan serta meminta izin untuk dokumentasi kegiatan",
+    "Mengunggah lewat akun pribadi tertutup",
+    "Mengirimnya ke grup pertemanan saja"
+   ],
+   "pembahasan": "Akuntabel: menjaga informasi internal.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    2,
+    5,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "tkp-layananp-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Layanan Prima",
+   "soal": "Antrean layanan panjang dan warga mulai gelisah. Sikap Anda ...",
+   "opsi": [
+    "Melayani seperti biasa tanpa menanggapi",
+    "Meminta warga bersabar tanpa penjelasan",
+    "Menjelaskan penyebab dan perkiraan waktu, menyediakan informasi, dan mengusulkan perbaikan alur kepada atasan",
+    "Menutup loket sementara untuk istirahat",
+    "Menyalahkan jumlah petugas"
+   ],
+   "pembahasan": "Berorientasi pelayanan.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    2,
+    3,
+    5,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "tkp-komunika-t01-0001",
+   "kategori": "TKP",
+   "subtema": "Komunikasi",
+   "soal": "Pimpinan baru memiliki gaya kerja yang berbeda dari pimpinan sebelumnya. Sikap Anda ...",
+   "opsi": [
+    "Tetap bekerja dengan cara lama",
+    "Membandingkan terus dengan pimpinan sebelumnya",
+    "Mempelajari harapan pimpinan baru, menyesuaikan diri, dan berkomunikasi secara terbuka",
+    "Menunggu pimpinan menyesuaikan diri",
+    "Menghindar dari pimpinan baru"
+   ],
+   "pembahasan": "Adaptif dan loyal.",
+   "sumber": "orisinal (Claude)",
+   "terverifikasi": false,
+   "skor": [
+    1,
+    2,
+    5,
+    3,
+    1
+   ]
+  }
+ ]
+}
